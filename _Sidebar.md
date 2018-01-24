@@ -1,4 +1,4 @@
 [Home](https://github.com/strazdinsg/gamelab/wiki)<br>
 [Hello world](https://github.com/strazdinsg/gamelab/wiki/Hello-world)<br>
-[Creating an entity](https://github.com/strazdinsg/gamelab/wiki/Creating-an-entity)
+[Creating an entity](https://github.com/strazdinsg/gamelab/wiki/Creating-an-entity)<br>
 [Input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling)
