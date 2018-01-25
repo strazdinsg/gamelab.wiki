@@ -111,5 +111,7 @@ With Tide you use the TideMapLoader:
 ```
 
 [Read about performance considerations.](https://github.com/libgdx/libgdx/wiki/Tile-maps#performance-considerations)
+
 [Exampels from libGDX developers.](https://github.com/libgdx/libgdx/wiki/Tile-maps#examples)
+
 [My source code with example for loading and rendering tiled maps.](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/21%20Tile%20Maps/core/src/com/mygdx/game)
