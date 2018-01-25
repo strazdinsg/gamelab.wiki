@@ -2,4 +2,5 @@
 [Hello world](https://github.com/strazdinsg/gamelab/wiki/Hello-world)<br>
 [Creating an entity](https://github.com/strazdinsg/gamelab/wiki/Creating-an-entity)<br>
 [Input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling)<br>
-[Timed events](https://github.com/strazdinsg/gamelab/wiki/Timed-events)
+[Timed events](https://github.com/strazdinsg/gamelab/wiki/Timed-events)<br>
+[Playing background music](https://github.com/strazdinsg/gamelab/wiki/Playing-background-music)<br>
