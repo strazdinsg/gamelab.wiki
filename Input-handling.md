@@ -10,7 +10,7 @@ boolean isButtonPressed();
 ```
 For a full list see the [documentation](https://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/Input.html)<br>
 These functions lets you ask if a key is currently pressed or has been pressed since last update, and if a mousebutton is currently pressed.<br>
-Using this we can write the following code to capture events having to do with the W key
+Using this we can write the following code to capture events having to do with the W key (put these lines in the render() method - call them on every game frame)
 ```
 if (Gdx.input.isKeyJustPressed(Input.Keys.W)){
     System.out.println("W was just pressed!");
