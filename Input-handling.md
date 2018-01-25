@@ -2,6 +2,8 @@
 When it comes to handling input, be it from a keyboard, mouse or touchpad, there are two ways to do it.<br>
 Polling and events. LibGDX allows both methods, and choosing which to use can be dependent on the task or on personal preferance.<br>
 ## Polling
+See [Example #3](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/03%20Input%20handling), class [InputHandlingExample](https://github.com/strazdinsg/gamelab/blob/master/Tutorials/03%20Input%20handling/core/src/no/ntnu/InputHandlingExample.java).
+
 Polling means asking the system about the current input, often done every frame or game update. LibGDX has an object, Gdx.Input, that gives the following functions among others to allow your code to ask about different kinds of input:
 ```
 boolean isKeyPressed(int key);
