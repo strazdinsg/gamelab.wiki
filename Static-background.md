@@ -2,4 +2,4 @@ In order to establish a static background. You need to load an image that makes 
 
 Read more about how cameras work [here](https://github.com/libgdx/libgdx/wiki/Orthographic-camera).
 
-Link to the tutorial source code: [<source>](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/20%20Show%20background%20image/core/src/com/mygdx/game)
+Link to the tutorial source code: [example](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/20%20Show%20background%20image/core/src/com/mygdx/game)
