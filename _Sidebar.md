@@ -4,4 +4,4 @@
 [Input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling)<br>
 [Timed events](https://github.com/strazdinsg/gamelab/wiki/Timed-events)<br>
 [Playing background music](https://github.com/strazdinsg/gamelab/wiki/Playing-background-music)<br>
-[Tile maps](https://github.com/strazdinsg/gamelab/wiki/Tile-maps)
+[Tile maps](https://github.com/strazdinsg/gamelab/wiki/Tile-maps)<br>
