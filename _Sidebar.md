@@ -7,3 +7,4 @@
 [Playing background music](https://github.com/strazdinsg/gamelab/wiki/Playing-background-music)<br>
 [Playing audio on input event](https://github.com/strazdinsg/gamelab/wiki/Playing-audio-on-mouse-button-click)<br>
 [Tile maps](https://github.com/strazdinsg/gamelab/wiki/Tile-maps)<br>
+[Switching between screens](https://github.com/strazdinsg/gamelab/wiki/Switching-between-screens)<br>
