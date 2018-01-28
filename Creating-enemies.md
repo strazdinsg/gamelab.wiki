@@ -5,5 +5,5 @@ One may want the following features for enemies:
 * Autonomous movement (See code in [Tutorial 08](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/08%20Enemy))
 * Several movement behaviors (AI algorithms) for different enemy types and common base class (See Tutorial 09)
 * Spawning enemies at random intervals, with a given probability (See Tutorial 10)
-* Detecting collisions: enemies colliding with the player, bullets, other enemies, etc (See Wiki on [Collision detetcion](https://github.com/strazdinsg/gamelab/wiki/Collision-detection))
+* Detecting collisions: enemies colliding with the player, bullets, other enemies, etc (See Wiki on [Collision detection](https://github.com/strazdinsg/gamelab/wiki/Collision-detection))
 
