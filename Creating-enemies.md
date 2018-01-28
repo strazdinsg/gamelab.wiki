@@ -1,5 +1,5 @@
 Sometimes you want to create enemies (or other entities) that move autonomously in the game world.
-Enemies can be defined as indivdual entities (See tutorial on [creating entities](https://github.com/strazdinsg/gamelab/wiki/Creating-an-entity)). 
+Enemies can be defined as indivdual entities (See tutorial on [creating entities](https://github.com/strazdinsg/gamelab/wiki/Create-an-entity)). 
 
 One may want the following features for enemies:
 * Autonomous movement (See code in [Tutorial 08](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/08%20Enemy))
