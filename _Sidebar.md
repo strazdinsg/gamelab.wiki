@@ -1,6 +1,7 @@
 [Home](https://github.com/strazdinsg/gamelab/wiki)<br>
 [Hello world](https://github.com/strazdinsg/gamelab/wiki/Hello-world)<br>
 [Creating an entity](https://github.com/strazdinsg/gamelab/wiki/Create-an-entity)<br>
+[Moving and rotating an entity](https://github.com/strazdinsg/gamelab/wiki/Moving-and-rotating-an-entity)<br>
 [Creating enemies](https://github.com/strazdinsg/gamelab/wiki/Creating-enemies)<br>
 [Static background](https://github.com/strazdinsg/gamelab/wiki/Static-background)<br>
 [Input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling)<br>
