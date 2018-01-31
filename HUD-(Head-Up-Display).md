@@ -73,3 +73,31 @@ There is a simple recipe to create a HUD like this. First you create batch, stag
         table.add(levelIntLevel).expandX();
     }
 ```
+
+### Updating HUD values
+
+When you want to update the variables in the HUD, such as lives, score, and level. You need to fetch the current value from the GameState-instance for each render(in order to stay up to date). Therefore, we update our render-method like this.
+
+```java
+     /**
+     * Renders the HUD.
+     */
+    public void render() {
+
+        // Draws stage content on it's batch
+        // with the view of it's camera.
+        stage.draw();
+
+        // Retrieves the game state score and updates it.
+        score = gameState.getInt(game.KSCORE);
+        scoreIntLabel.setText(String.format("%03d", score));
+
+        // Retrieves the game state lives and updates it.
+        lives = gameState.getInt(game.KLIVES);
+        livesIntLabel.setText(String.format("%02d", lives));
+
+        // Retrieves the game state level and updates it.
+        level = gameState.getInt(game.KLEVEL);
+        levelIntLevel.setText(String.format("%03d", level));
+    }
+```
