@@ -12,3 +12,4 @@
 [Switching between screens](https://github.com/strazdinsg/gamelab/wiki/Switching-between-screens)<br>
 [Saving and loading game state](https://github.com/strazdinsg/gamelab/wiki/Save-and-load-game-state)<br>
 [Viewports](https://github.com/strazdinsg/gamelab/wiki/Viewports)<br>
+[HUD (Head-Up-Display)](https://github.com/strazdinsg/gamelab/wiki/HUD-(Head-Up-Display))<br>
