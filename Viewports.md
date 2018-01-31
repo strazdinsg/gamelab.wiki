@@ -159,6 +159,7 @@ The ScreenViewport doesn't use a virtual width, and height. It will always match
 [In our example](https://github.com/strazdinsg/gamelab/blob/master/Tutorials/23%20Viewports/core/src/com/mygdx/game/ViewportExample.java), you can test for yourselves how the viewports work. Just uncomment the viewport you want to try. The application will draw a static background "sky1.png", which will allow us to see black bars, slightly stretched image, or missing parts of the image. (Notice the upper right sky changes in most viewports)
 
 [Examples from LibGDX developers.](https://github.com/libgdx/libgdx/wiki/Viewports#examples)
+
 [ Read more about viewports at LibGDX Wiki.](https://github.com/libgdx/libgdx/wiki/Viewports)
 
 
