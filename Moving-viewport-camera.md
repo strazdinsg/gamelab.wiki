@@ -10,7 +10,9 @@ The viewport is created to scale the map properly, with the use of "UNIT_SCALE" 
         // A viewport manages a cameras viewportWidth and viewportHeight.
         // Thus it needs a camera to be supplied the constructor.
         camera = map.getGameCamera();
-        viewport = new FitViewport(WIDTH * map.UNIT_SCALE, HEIGHT * map.UNIT_SCALE, camera);
+        viewport = new FitViewport(WIDTH * map.UNIT_SCALE
+                                   , HEIGHT * map.UNIT_SCALE
+                                   , camera);
 
         // Applies every render that happens, to the viewport.
         viewport.apply();
