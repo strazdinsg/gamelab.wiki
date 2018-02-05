@@ -23,4 +23,4 @@ entitySprite.translateX(speed * dt);
 entitySprite.rotate(-(float) (360 / (2 * 3.14 * spriteRadius)) * speed * dt);
 ```
 If the frametime is one second, then the entity will move 100 pixels, if the frametime is half a second, then it will move 50 pixels, so now the entity will always move 100 pixels every second.<br>
-To see the resulting code from this tutorial click [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/05%20Moving%20and%20entity%20properly).
+To see the resulting code from this tutorial click [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/05%20Moving%20an%20entity%20properly).
