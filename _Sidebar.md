@@ -13,3 +13,4 @@
 [Saving and loading game state](https://github.com/strazdinsg/gamelab/wiki/Save-and-load-game-state)<br>
 [Viewports](https://github.com/strazdinsg/gamelab/wiki/Viewports)<br>
 [HUD (Head-Up-Display)](https://github.com/strazdinsg/gamelab/wiki/HUD-(Head-Up-Display))<br>
+[Moving viewport/camera](https://github.com/strazdinsg/gamelab/wiki/Moving-viewport-camera)
