@@ -16,4 +16,5 @@
 [HUD (Head-Up-Display)](https://github.com/strazdinsg/gamelab/wiki/HUD-(Head-Up-Display))<br>
 [Moving viewport/camera](https://github.com/strazdinsg/gamelab/wiki/Moving-viewport-camera)<br>
 [Dialog without text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-without-text-input)<br>
-[Dialog with text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-with-text-input)
+[Dialog with text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-with-text-input)<br>
+[Text input field](https://github.com/strazdinsg/gamelab/wiki/Text-input-field)<br>
