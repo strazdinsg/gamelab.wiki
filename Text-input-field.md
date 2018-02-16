@@ -90,6 +90,22 @@ In our example we also adds the username entered to the game state instance, as 
     }
 ```
 
+This is how the text field looks when you run the example code.
+![Initial look](https://i.imgur.com/qo9fdPc.png)
+
+This is how the text field looks when you have typed something.
+![TextField after typing](https://i.imgur.com/0xEVof8.png)
+
+Before you press enter, to set your username, the game state will print this:
+```
+Current game state: {username:null}
+```
+
+When enter is pressed, and the string typed is not empty, the text field will disappear and the game state changes. It will now return this:
+```
+Current game state: {username:{class:java.lang.String,value:TextInputExampleUsername}}
+```
+
 Source code on this example. TODO: Adding links when merged with master.
 
 
