@@ -18,4 +18,4 @@
 [Dialog without text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-without-text-input)<br>
 [Dialog with text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-with-text-input)<br>
 [Text input field](https://github.com/strazdinsg/gamelab/wiki/Text-input-field)<br>
-[Changing texture of entity on key press](https://github.com/strazdinsg/gamelab/wiki/Changing-texture-of-entity-on-key-press)<br>
+[Changing texture of entity](https://github.com/strazdinsg/gamelab/wiki/Changing-texture-of-entity-on-key-press)<br>
