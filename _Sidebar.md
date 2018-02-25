@@ -4,6 +4,7 @@
 [Moving and rotating an entity](https://github.com/strazdinsg/gamelab/wiki/Moving-and-rotating-an-entity)<br>
 [Moving an entity properly](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/04%20Moving%20an%20entity%20properly)<br>
 [Creating enemies](https://github.com/strazdinsg/gamelab/wiki/Creating-enemies)<br>
+[Creating bullets](https://github.com/strazdinsg/gamelab/wiki/Creating-bullets)<br>
 [Static background](https://github.com/strazdinsg/gamelab/wiki/Static-background)<br>
 [Input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling)<br>
 [Timed events](https://github.com/strazdinsg/gamelab/wiki/Timed-events)<br>
