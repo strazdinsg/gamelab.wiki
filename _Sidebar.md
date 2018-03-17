@@ -20,3 +20,6 @@
 [Dialog with text input](https://github.com/strazdinsg/gamelab/wiki/Dialog-with-text-input)<br>
 [Text input field](https://github.com/strazdinsg/gamelab/wiki/Text-input-field)<br>
 [Changing texture of entity](https://github.com/strazdinsg/gamelab/wiki/Changing-texture-of-entity-on-key-press)<br>
+[Collision detection](https://github.com/strazdinsg/gamelab/wiki/Collision-detection)<br>
+[Moving on user input](https://github.com/strazdinsg/gamelab/wiki/Moving-entity-on-user-input)<br>
+[Physics simulation](https://github.com/strazdinsg/gamelab/wiki/Physics-simulation)<br>
