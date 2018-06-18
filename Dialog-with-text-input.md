@@ -46,3 +46,5 @@ public class TextInputListener implements Input.TextInputListener {
     }
 }
 ```
+
+[Example code](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/25%20dialog%20with%20text%20input)
