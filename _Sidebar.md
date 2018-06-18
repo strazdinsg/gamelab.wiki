@@ -24,3 +24,4 @@
 [Collision detection](https://github.com/strazdinsg/gamelab/wiki/Collision-detection)<br>
 [Moving on user input](https://github.com/strazdinsg/gamelab/wiki/Moving-entity-on-user-input)<br>
 [Physics simulation](https://github.com/strazdinsg/gamelab/wiki/Physics-simulation)<br>
+[Piano example](https://github.com/strazdinsg/gamelab/wiki/Piano-Example)<br>
