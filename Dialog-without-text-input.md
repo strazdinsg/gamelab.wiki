@@ -131,3 +131,5 @@ As an example of the output we get, this is what we see in the console when the 
 ```
 Chosen: true
 ```
+
+[Example code](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/24%20Text%20dialog%20without%20text%20%20input)
