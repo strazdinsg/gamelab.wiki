@@ -24,3 +24,5 @@ Approach 2:
         return true;
     }
 ```
+
+The example related to this tutorial is located [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/15%20Playing%20sound%20on%20event%20trigger).
