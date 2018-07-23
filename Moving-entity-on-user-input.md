@@ -1,4 +1,3 @@
-# Moving an entity on user input
 This tutorial builds on the earlier tutorials, [moving an entity properly](https://github.com/strazdinsg/gamelab/wiki/Moving-an-entity-properly) and [input handling](https://github.com/strazdinsg/gamelab/wiki/Input-handling).<br>
 We will be using the code from the [moving an entity properly](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/05%20Moving%20an%20entity%20properly).<br>
 <br>
