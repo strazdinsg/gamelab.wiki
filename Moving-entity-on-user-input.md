@@ -48,4 +48,4 @@ Vector2 viewVector = mousePosition.sub(entityPosition);
 float viewAngle = viewVector.angle();
 ```
 We set the rotation of the sprite to `viewAngle` with `entitySprite.setRotation(viewAngle)` and if we run the game, we'll see the entity rotating towards the mouse as the mouse or entity moves. To make this more obvious, we've replaced the football-texture with an arrow to make this easier to see.<br>
-To see and test the code made in this tutorial, click [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/06%20Moving%20on%20user%20input).
+To see and test the code made in this tutorial, click [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/06%20Moving%20entity%20on%20user%20input).
