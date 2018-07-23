@@ -1,4 +1,3 @@
-# Moving an entity properly
 In the tutorial on [Moving and rotating an entity](https://github.com/strazdinsg/gamelab/wiki/Moving-and-rotating-an-entity) we created an entity that moves a set distance every frame. This is often way to do it, as it would move slower on a slower computer, and faster on a faster computer, while what we want in most cases is to move the entity a set amount every second, regardless of the framerate.<br>
 We'll take the [code](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/04%20Moving%20and%20rotating%20an%20entity) from the previous tutorial.<br>
 Here we introduce a new term, frametime, which is the time between the last two frames, which in libGDX is called the `delta time`
