@@ -83,4 +83,6 @@ box2Sprite.draw(batch);
 floorSprite.draw(batch);
 batch.end();
 ```
-If we now run the program, we will see two boxes fall down, hit a platform and bounce off of each other a bit before coming to a standstill. And if we use the arrow keys, we can make one of the boxes roll around, and fly around. To try this code for yourself, download it [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/26%202d%20physics).
+If we now run the program, we will see two boxes fall down, hit a platform and bounce off of each other a bit before coming to a standstill. And if we use the arrow keys, we can make one of the boxes roll around, and fly around. 
+
+To try this code for yourself, download it [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/26%202d%20physics).
