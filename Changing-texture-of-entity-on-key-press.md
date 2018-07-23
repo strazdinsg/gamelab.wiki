@@ -25,7 +25,7 @@ Then we use this method based on the input.
     }
 ```
 
-See our example here. TODO when example is in master.
+See our example [here](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/28%20Change%20texture%20of%20entity%20on%20key%20press).
 
 To read more about entities(sprites), go [here.](https://github.com/strazdinsg/gamelab/wiki/Create-an-entity)
 
