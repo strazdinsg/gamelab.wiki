@@ -45,7 +45,8 @@ fixtureDef.shape = floorShape;
 floor.createFixture(fixtureDef);
 ```
 We reuse the fixture object for all the bodies, and as you can see, we have a few properties to toy with, density to increase or decrease the mass of the body, restitution to make the body firm or bouncy, friction to make the body unslippery or slippery, we also add the shape we created earlier. We then call `createFixture` to attach the fixture to the bodies, we will not go into what a fixture is in this tutorial, but know that this function returns a `Fixture`-object that you can store in order to change properties of the object at a later time, we will ignore this object as we won't be using it.
-## manipulating bodies
+
+## Manipulating bodies
 We want to be able to be able to influence and move things in the simulation, this is done either by applying forces to the bodies or by directly setting the position. We'll add some control to one of our boxes by adding the following to the render function:
 ```
 if (Gdx.input.isKeyPressed(Keys.RIGHT)){
