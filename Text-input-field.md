@@ -106,7 +106,7 @@ When enter is pressed, and the string typed is not empty, the text field will di
 Current game state: {username:{class:java.lang.String,value:TextInputExampleUsername}}
 ```
 
-Source code on this example. TODO: Adding links when merged with master.
+[Source code on this example](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/106%20Dialog%20with%20text%20input%20in%20game%20window). 
 
 
 
