@@ -2,7 +2,7 @@
 [Hello world](https://github.com/strazdinsg/gamelab/wiki/Hello-world)<br>
 [Creating an entity](https://github.com/strazdinsg/gamelab/wiki/Create-an-entity)<br>
 [Moving and rotating an entity](https://github.com/strazdinsg/gamelab/wiki/Moving-and-rotating-an-entity)<br>
-[Moving an entity properly](https://github.com/strazdinsg/gamelab/tree/master/Tutorials/04%20Moving%20an%20entity%20properly)<br>
+[Moving an entity properly](https://github.com/strazdinsg/gamelab/wiki/Moving-an-entity-properly)<br>
 [Creating enemies](https://github.com/strazdinsg/gamelab/wiki/Creating-enemies)<br>
 [Creating bullets](https://github.com/strazdinsg/gamelab/wiki/Creating-bullets)<br>
 [Static background](https://github.com/strazdinsg/gamelab/wiki/Static-background)<br>
