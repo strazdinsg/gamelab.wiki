@@ -1,6 +1,5 @@
-# Physics simulation
 LibGDX comes with an implementation of the box2D physics-engine, this engine allows you to define objects with shapes and properties, called bodies, and then to simulate gravity and the interactions between these bodies. In this tutorial we will see how we can use this to create a simple physics simulation.<br>
-## The setup
+# The setup
 
 There are two main classes in box2D, the `World`-class which is the class that holds all the bodies in the simulation, and that does the actual simulating, as well as the `Body`-class, that represents a body in the simulation.<br>
 Our project will have three bodies, two of them will be boxes and the third one will be a static floor for the boxes to stand on. So we add the following to our main class:
@@ -46,7 +45,7 @@ floor.createFixture(fixtureDef);
 ```
 We reuse the fixture object for all the bodies, and as you can see, we have a few properties to toy with, density to increase or decrease the mass of the body, restitution to make the body firm or bouncy, friction to make the body unslippery or slippery, we also add the shape we created earlier. We then call `createFixture` to attach the fixture to the bodies, we will not go into what a fixture is in this tutorial, but know that this function returns a `Fixture`-object that you can store in order to change properties of the object at a later time, we will ignore this object as we won't be using it.
 
-## Manipulating bodies
+# Manipulating bodies
 We want to be able to be able to influence and move things in the simulation, this is done either by applying forces to the bodies or by directly setting the position. We'll add some control to one of our boxes by adding the following to the render function:
 ```
 if (Gdx.input.isKeyPressed(Keys.RIGHT)){
@@ -60,7 +59,7 @@ if (Gdx.input.isKeyPressed(Keys.UP)){
 }
 ```
 When the left or right key is pressed, we apply a rotational torque to box 1, note that we scale the rotation by the inertia of the box, so that we get a rotational acceleration of 3. We do the same when the up key is pressed, but we apply a linear force in the positive y direction, which is twice the magnitude of the gravity in the simulation, and scaled up by the mass of the body, meaning we accelerate upwards with roughtly one g.
-## The simulating
+# The simulating
 Now, in order to progress the simulation, we need to call the `step`-function on the `World` object, this function takes three arguments, the first is how long time to simulate, while the two others say how accurately it should simulate, higher numbers means a more accurate simulation, but also takes more time, so a recommended value is 2 and 6, but can be increased or decreased as needed.<br>
 But for the length of time to simulate, we want the simulation to be running at a constant speed, so a simple solution for this is to use the frametime as the simulationtime, so we add the following to the `render`-function:
 ```
