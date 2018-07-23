@@ -1,4 +1,3 @@
-# Collision detection
 This tutorial builds upon ideas and code from the [physics simulation tutorial](https://github.com/strazdinsg/gamelab/wiki/Physics-simulation).<br>
 We have seen how we can simulate physics, and interact with this simulation, but we have yet to look at extracting data from it. Collision detection is detecting whenever two bodies touch eachother, and is essential for triggering an event when for example the player touches the goal, or a bullet hits an enemy. <br>
 To do this, we need to define a contact listener, which is a class with functions that are called whenever a collision occurs in the simulation. We will use our main class for this, we add an implement to our main class:
